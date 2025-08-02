@@ -1,0 +1,8 @@
+<?php
+
+use App\Http\Controllers\WeatherController;
+use Illuminate\Support\Facades\Route;
+
+// Weather routes
+Route::get('/', [WeatherController::class, 'index'])->name('weather.index');
+Route::post('/weather', [WeatherController::class, 'getWeather'])->name('weather.get');
